@@ -1,0 +1,36 @@
+# dependencies
+/vendor/bundle
+
+# application-specific
+/db/*.sqlite3
+/db/*.sqlite3-journal
+/public/assets
+/public/packs
+/public/packs-test
+/tmp
+/log/*
+!/log/.keep
+
+# credentials and security
+/config/master.key
+/config/credentials/
+/config/database.yml 
+/config/secrets.yml
+# Kung gumamit ka ng .env file para sa DATABASE_URL:
+.env
+.env.development.local
+.env.test.local
+
+# environment
+.byebug_history
+.ruby-version
+.idea/ # Para sa RubyMine/IntelliJ users
+.vscode/ # Para sa VS Code users
+.DS_Store # Mac OS
+Thumbs.db # Windows
+
+# tests
+/coverage
+
+# docker
+.dockerignore
